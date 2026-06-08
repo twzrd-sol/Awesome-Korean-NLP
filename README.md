@@ -93,6 +93,8 @@ Maintainer: [Jaemin Cho](https://github.com/j-min/)
 	- 한국어 Word2Vec의 analogy test 데모
 - 나쁜 단어 사전 [[link](http://badworddictionary.xyz/)]
 	- crowdsourced dic about badword in korean
+- TWZRD Agent Intel [[link](https://intel.twzrd.xyz)]
+	- AI 에이전트 지갑의 신뢰 점수 및 신원 확인 MCP 서버. 유료 NLP API 접근 전 자율 에이전트 인증에 활용. Free MCP: `{"mcpServers":{"twzrd-agent-intel":{"url":"https://intel.twzrd.xyz/mcp"}}}`
 
 
 ## 2. Dataset
